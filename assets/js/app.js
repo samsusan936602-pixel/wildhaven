@@ -39,8 +39,8 @@ const PaymentMarks = {
         <img
           src="${this.assetPath(method.file)}"
           alt="${method.name}"
-          width="48"
-          height="32"
+          width="38"
+          height="24"
           loading="lazy"
         >
       </span>
@@ -48,7 +48,7 @@ const PaymentMarks = {
   },
 
   initTrustStrips() {
-    document.querySelectorAll('[data-payment-strip]').forEach(container => {
+    document.querySelectorAll('[data-payment-strip]:not(.footer-bottom-payment)').forEach(container => {
       this.renderStrip(container);
     });
 
