@@ -1,0 +1,101 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account | WildHaven</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=Cormorant:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css"><link rel="stylesheet" href="/assets/css/animations.css"><link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦜</text></svg>">
+</head>
+<body>
+  <nav class="navbar"><div class="navbar-inner"><a href="/index.html" class="navbar-logo"><svg viewBox="0 0 32 32" fill="none"><path d="M16 2L8 14h4l-6 10h8l-2 6 8-10h-4l4-6h-4l4-8z" fill="#1a3a2e" stroke="#7a9e6e" stroke-width="1"/></svg>WildHaven</a><ul class="navbar-menu"><li><a href="/index.html">Home</a></li><li class="has-dropdown"><a href="/shop.html">Shop</a><div class="dropdown-menu"><a href="/shop.html?category=bird-feeding">Bird Feeding</a><a href="/shop.html?category=backyard-habitat">Backyard Habitat</a><a href="/shop.html?category=observation">Observation</a><a href="/shop.html?category=garden-nature">Garden Nature</a><a href="/shop.html?category=cleaning">Cleaning & Maintenance</a></div></li><li><a href="/learn.html">Learn</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul><div class="navbar-actions"><a href="#" class="navbar-icon-btn" data-search-toggle title="Search"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg></a><a href="/login.html" class="navbar-icon-btn" data-auth-link><svg width="22" height="22" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg></a><a href="#" class="navbar-icon-btn" data-cart-toggle><svg width="22" height="22" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg><span class="cart-count" style="display:none">0</span></a><div class="navbar-toggle" onclick="toggleMobileMenu()"><span></span><span></span><span></span></div></div></div></nav>
+  <div class="mobile-menu"><a href="/index.html">Home</a><a href="/shop.html">Shop All</a><a href="/shop.html?category=bird-feeding">Bird Feeding</a><a href="/shop.html?category=backyard-habitat">Backyard Habitat</a><a href="/shop.html?category=observation">Observation</a><a href="/shop.html?category=garden-nature">Garden Nature</a><a href="/shop.html?category=cleaning">Cleaning & Maintenance</a><a href="/learn.html">Learn</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/login.html">Login / Register</a></div>
+
+  <div class="breadcrumb"><div class="container"><a href="/index.html">Home</a><span>/</span><span class="current">My Account</span></div></div>
+
+  <div class="container">
+    <div class="account-layout">
+      <aside class="account-sidebar">
+        <h4>Account Menu</h4>
+        <ul>
+          <li><a href="#orders" class="active" onclick="showAccountTab('orders')">My Orders</a></li>
+          <li><a href="#profile" onclick="showAccountTab('profile')">Profile</a></li>
+          <li><a href="#addresses" onclick="showAccountTab('addresses')">Addresses</a></li>
+          <li><a href="#wishlist" onclick="showAccountTab('wishlist')">Wishlist</a></li>
+          <li><a href="#" onclick="Auth.logout();return false;">Logout</a></li>
+        </ul>
+      </aside>
+      <div class="account-content" id="account-content">
+        <div id="tab-orders">
+          <h3>My Orders</h3>
+          <div class="order-card">
+            <div class="order-card-header">
+              <span class="order-num">Order #WH20260315-001</span>
+              <span class="order-status delivered">Delivered</span>
+            </div>
+            <p style="font-size:0.85rem;color:var(--gray-dark);">Placed on March 15, 2026 · 2 items · $89.98</p>
+            <a href="#" style="font-size:0.85rem;color:var(--forest-green);">View Details →</a>
+          </div>
+          <div class="order-card">
+            <div class="order-card-header">
+              <span class="order-num">Order #WH20260228-002</span>
+              <span class="order-status shipped">Shipped</span>
+            </div>
+            <p style="font-size:0.85rem;color:var(--gray-dark);">Placed on February 28, 2026 · 1 item · $129.00</p>
+            <a href="#" style="font-size:0.85rem;color:var(--forest-green);">View Details →</a>
+          </div>
+          <div class="order-card">
+            <div class="order-card-header">
+              <span class="order-num">Order #WH20260210-003</span>
+              <span class="order-status processing">Processing</span>
+            </div>
+            <p style="font-size:0.85rem;color:var(--gray-dark);">Placed on February 10, 2026 · 3 items · $215.97</p>
+            <a href="#" style="font-size:0.85rem;color:var(--forest-green);">View Details →</a>
+          </div>
+        </div>
+        <div id="tab-profile" style="display:none;">
+          <h3>Profile Information</h3>
+          <form id="profile-form">
+            <div class="form-row"><div class="form-group"><label>First Name</label><input type="text" name="first_name" value="John"></div><div class="form-group"><label>Last Name</label><input type="text" name="last_name" value="Smith"></div></div>
+            <div class="form-group"><label>Email</label><input type="email" name="email" value="john.smith@example.com"></div>
+            <div class="form-group"><label>Phone</label><input type="tel" name="phone" value="(303) 555-0100"></div>
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+          </form>
+        </div>
+        <div id="tab-addresses" style="display:none;">
+          <h3>Saved Addresses</h3>
+          <div style="border:1px solid var(--gray-light);border-radius:var(--radius-md);padding:20px;margin-bottom:16px;">
+            <strong>Home</strong><p style="font-size:0.9rem;color:var(--gray-dark);margin-top:8px;">1234 Mountain View Drive<br>Denver, CO 80202<br>United States</p>
+            <a href="#" style="font-size:0.85rem;color:var(--forest-green);">Edit →</a>
+          </div>
+          <button class="btn btn-secondary">Add New Address</button>
+        </div>
+        <div id="tab-wishlist" style="display:none;">
+          <h3>My Wishlist</h3>
+          <p style="color:var(--gray-dark);">Your wishlist is empty. <a href="/shop.html" style="color:var(--forest-green);">Browse products →</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer"><div class="container"><div class="footer-bottom"><p><a href="/policies/privacy.html#donotsell" style="color:rgba(245,240,230,0.6);text-decoration:underline;">Do Not Sell My Personal Information</a> | &copy; 2026 WildHaven. All rights reserved. WildHaven LLC, Denver, Colorado 80202.</p></div></div></footer>
+  <div class="search-overlay" id="searchOverlay"><div class="search-close" onclick="closeSearch()"><svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></div><div class="search-box"><input type="text" id="searchInput" placeholder="Search for bird feeders, houses, baths..." autocomplete="off"><div class="search-results" id="searchResults"></div><p class="search-hint">Type to search products. Press ESC to close.</p></div></div>
+  <div class="overlay"></div><div class="cart-drawer"><div class="cart-drawer-header"><h3>Your Cart</h3><button class="cart-drawer-close" onclick="Cart.closeDrawer()"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button></div><div class="cart-drawer-body"></div><div class="cart-drawer-footer"></div></div>
+  <script src="/assets/js/api.js"></script><script src="/assets/js/cart.js"></script><script src="/assets/js/auth.js"></script><script src="/assets/js/animations.js"></script><script src="/assets/js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (!Auth.isLoggedIn()) {
+        window.location.href = '/login.html?redirect=/account.html';
+      }
+    });
+    function showAccountTab(tab) {
+      document.querySelectorAll('[id^="tab-"]').forEach(t => t.style.display = 'none');
+      document.getElementById('tab-' + tab).style.display = 'block';
+      document.querySelectorAll('.account-sidebar ul li a').forEach(a => a.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
