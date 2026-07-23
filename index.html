@@ -1,0 +1,543 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WildHaven | Bring Birds Home — Backyard Bird Sanctuary</title>
+  <meta name="description" content="Create a living habitat in your backyard. Premium feeders, houses, and habitat essentials crafted for nature lovers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=Cormorant:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/animations.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦜</text></svg>">
+</head>
+<body>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar transparent" id="navbar">
+    <div class="navbar-inner">
+      <a href="/index.html" class="navbar-logo">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M16 2L8 14h4l-6 10h8l-2 6 8-10h-4l4-6h-4l4-8z" fill="#1a3a2e" stroke="#7a9e6e" stroke-width="1"/></svg>
+        WildHaven
+      </a>
+      <ul class="navbar-menu">
+        <li><a href="/index.html" class="active">Home</a></li>
+        <li class="has-dropdown">
+          <a href="/shop.html">Shop</a>
+          <div class="dropdown-menu">
+            <a href="/shop.html?category=bird-feeding">Bird Feeding</a>
+            <a href="/shop.html?category=backyard-habitat">Backyard Habitat</a>
+            <a href="/shop.html?category=observation">Observation</a>
+            <a href="/shop.html?category=garden-nature">Garden Nature</a>
+            <a href="/shop.html?category=cleaning">Cleaning & Maintenance</a>
+          </div>
+        </li>
+        <li><a href="/learn.html">Learn</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+      <div class="navbar-actions">
+        <a href="/login.html" class="navbar-icon-btn" data-auth-link title="Account">
+          <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+        </a>
+        <a href="#" class="navbar-icon-btn" data-cart-toggle title="Cart">
+          <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          <span class="cart-count" style="display:none">0</span>
+        </a>
+        <div class="navbar-toggle" onclick="toggleMobileMenu()">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Mobile Menu ===== -->
+  <div class="mobile-menu">
+    <a href="/index.html">Home</a>
+    <a href="/shop.html">Shop All</a>
+    <a href="/shop.html?category=bird-feeding">Bird Feeding</a>
+    <a href="/shop.html?category=backyard-habitat">Backyard Habitat</a>
+    <a href="/shop.html?category=observation">Observation</a>
+    <a href="/shop.html?category=garden-nature">Garden Nature</a>
+    <a href="/shop.html?category=cleaning">Cleaning & Maintenance</a>
+    <a href="/learn.html">Learn</a>
+    <a href="/about.html">About</a>
+    <a href="/contact.html">Contact</a>
+    <a href="/login.html">Login / Register</a>
+  </div>
+
+  <!-- ===== Screen 1: Immersive Hero ===== -->
+  <section class="hero-immersive" id="hero">
+    <div class="hero-bg-layer">
+      <div class="hero-bg-img" style="background-image: url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1920&q=80');" id="heroBg"></div>
+      <div class="hero-bg-overlay"></div>
+    </div>
+    <div class="hero-birds">
+      <div class="bird-fly bird-1"><svg viewBox="0 0 50 30" fill="white"><path d="M2 18 Q12 8 25 16 Q38 8 48 18 Q38 12 25 22 Q12 12 2 18z"/></svg></div>
+      <div class="bird-fly bird-2"><svg viewBox="0 0 50 30" fill="white"><path d="M2 18 Q12 8 25 16 Q38 8 48 18 Q38 12 25 22 Q12 12 2 18z"/></svg></div>
+      <div class="bird-fly bird-3"><svg viewBox="0 0 50 30" fill="white"><path d="M2 18 Q12 8 25 16 Q38 8 48 18 Q38 12 25 22 Q12 12 2 18z"/></svg></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="label-text">Backyard Bird Sanctuary</span>
+        <h1>Bring Birds Home.</h1>
+        <p>Create a living habitat in your backyard. Premium feeders, houses, and habitat essentials crafted for nature lovers.</p>
+        <div class="hero-buttons">
+          <a href="/shop.html" class="btn btn-copper btn-lg btn-shine">Build Your Sanctuary</a>
+          <a href="/learn.html" class="btn btn-ghost-light btn-lg">Learn the Art</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+      <span>Scroll to Explore</span>
+    </div>
+  </section>
+
+  <!-- ===== Screen 2: Seasonal Scroll Narrative ===== -->
+  <section class="season-scroll" id="seasons">
+    <div class="season-track" id="seasonTrack">
+      <!-- Spring -->
+      <div class="season-panel active" data-season="spring">
+        <div class="season-panel-bg" style="background-image: url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1920&q=80');"></div>
+        <div class="season-panel-overlay"></div>
+        <div class="particles" id="springParticles"></div>
+        <div class="season-panel-content">
+          <span class="label-text" style="color: var(--copper-light);">Spring</span>
+          <h2>Migration Begins</h2>
+          <p>Warblers, finches, and hummingbirds return. Set up nectar feeders and nesting boxes to welcome them home.</p>
+          <a href="/shop.html?category=bird-feeding" class="btn btn-copper">Shop Spring Essentials</a>
+        </div>
+      </div>
+      <!-- Summer -->
+      <div class="season-panel" data-season="summer">
+        <div class="season-panel-bg" style="background-image: url('https://images.unsplash.com/photo-1486365227551-f3f90034a57c?w=1920&q=80');"></div>
+        <div class="season-panel-overlay"></div>
+        <div class="particles" id="summerParticles"></div>
+        <div class="season-panel-content">
+          <span class="label-text" style="color: var(--copper-light);">Summer</span>
+          <h2>Nesting Season</h2>
+          <p>Birds are raising young. Provide fresh water daily and keep feeders clean to support growing families.</p>
+          <a href="/shop.html?category=backyard-habitat" class="btn btn-copper">Shop Habitat</a>
+        </div>
+      </div>
+      <!-- Autumn -->
+      <div class="season-panel" data-season="autumn">
+        <div class="season-panel-bg" style="background-image: url('https://images.unsplash.com/photo-1500964757637-c85e8a162699?w=1920&q=80');"></div>
+        <div class="season-panel-overlay"></div>
+        <div class="particles" id="autumnParticles"></div>
+        <div class="season-panel-content">
+          <span class="label-text" style="color: var(--copper-light);">Autumn</span>
+          <h2>Preparation Time</h2>
+          <p>Birds stock up for winter. Offer high-fat foods like suet and peanuts. Clean and repair nesting boxes.</p>
+          <a href="/shop.html?category=bird-feeding" class="btn btn-copper">Shop Fall Feed</a>
+        </div>
+      </div>
+      <!-- Winter -->
+      <div class="season-panel" data-season="winter">
+        <div class="season-panel-bg" style="background-image: url('https://images.unsplash.com/photo-1551085254-e96b210db58a?w=1920&q=80');"></div>
+        <div class="season-panel-overlay"></div>
+        <div class="particles" id="winterParticles"></div>
+        <div class="season-panel-content">
+          <span class="label-text" style="color: var(--copper-light);">Winter</span>
+          <h2>Sanctuary</h2>
+          <p>Your feeder may be the difference between life and death. Heated birdbaths and suet feeders are essential.</p>
+          <a href="/shop.html?category=backyard-habitat" class="btn btn-copper">Shop Winter Care</a>
+        </div>
+      </div>
+      <div class="season-nav" id="seasonNav">
+        <div class="season-dot active" data-idx="0"></div>
+        <div class="season-dot" data-idx="1"></div>
+        <div class="season-dot" data-idx="2"></div>
+        <div class="season-dot" data-idx="3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Screen 3: Bird Species Collections ===== -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-title reveal">
+        <div class="section-label"><div class="line"></div><span>Shop by Bird Species</span></div>
+        <h2>Curated Collections for Every Bird</h2>
+        <p style="color: var(--gray-3); max-width: 560px; margin: 12px auto 0;">Not just feeders — complete habitat solutions designed around the birds you love.</p>
+      </div>
+      <div class="species-grid">
+        <a href="/shop.html?category=bird-feeding" class="species-card large reveal-scale" data-delay="1">
+          <div class="species-bg" style="background: url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&q=80') center/cover; min-height:576px;"></div>
+          <div class="species-card-overlay">
+            <span class="label-text">The Cardinal Collection</span>
+            <h3>Attract Cardinals</h3>
+            <p>Safflower seeds, platform feeders, and dense shrub plantings</p>
+            <span class="species-card-arrow">Explore Collection →</span>
+          </div>
+        </a>
+        <a href="/shop.html?category=bird-feeding" class="species-card reveal-scale" data-delay="2">
+          <div class="species-bg" style="background: url('https://images.unsplash.com/photo-1486365227551-f3f90034a57c?w=600&q=80') center/cover; min-height:280px;"></div>
+          <div class="species-card-overlay">
+            <span class="label-text">Hummingbird</span>
+            <h3>The Hummingbird Garden</h3>
+            <span class="species-card-arrow">Explore →</span>
+          </div>
+        </a>
+        <a href="/shop.html?category=backyard-habitat" class="species-card reveal-scale" data-delay="3">
+          <div class="species-bg" style="background: url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&q=80') center/cover; min-height:280px;"></div>
+          <div class="species-card-overlay">
+            <span class="label-text">Woodpecker</span>
+            <h3>The Woodpecker Habitat</h3>
+            <span class="species-card-arrow">Explore →</span>
+          </div>
+        </a>
+        <a href="/shop.html?category=bird-feeding" class="species-card reveal-scale" data-delay="1">
+          <div class="species-bg" style="background: url('https://images.unsplash.com/photo-1500964757637-c85e8a162699?w=600&q=80') center/cover; min-height:280px;"></div>
+          <div class="species-card-overlay">
+            <span class="label-text">Finch</span>
+            <h3>The Finch Flock</h3>
+            <span class="species-card-arrow">Explore →</span>
+          </div>
+        </a>
+        <a href="/shop.html?category=backyard-habitat" class="species-card reveal-scale" data-delay="2">
+          <div class="species-bg" style="background: url('https://images.unsplash.com/photo-1551085254-e96b210db58a?w=600&q=80') center/cover; min-height:280px;"></div>
+          <div class="species-card-overlay">
+            <span class="label-text">Bluebird</span>
+            <h3>The Bluebird Trail</h3>
+            <span class="species-card-arrow">Explore →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Screen 4: Scene-Based Product Showcase ===== -->
+  <section class="section section-bone" id="featuredProducts">
+    <div class="container-wide">
+      <div class="section-title reveal" style="margin-bottom: 60px;">
+        <div class="section-label"><div class="line"></div><span>Featured This Season</span></div>
+        <h2>Products in Their Natural Habitat</h2>
+      </div>
+      <div id="bestseller-grid" style="display:grid; grid-template-columns: 1fr 1fr; gap:0;">
+        <div class="spinner" style="grid-column: 1/-1;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Screen 5: Habitat Builder ===== -->
+  <section class="habitat-builder" id="habitatBuilder">
+    <div class="container">
+      <div class="section-title reveal" style="text-align:center; margin-bottom: 48px;">
+        <div class="section-label" style="justify-content:center;"><div class="line"></div><span style="color: var(--copper-light);">Habitat Builder Tool</span></div>
+        <h2>Design Your Backyard Ecosystem</h2>
+        <p style="color: rgba(245,240,230,0.7); max-width: 520px; margin: 12px auto 0;">Answer three questions and get a personalized habitat plan with product recommendations.</p>
+      </div>
+      <div class="habitat-steps">
+        <div class="habitat-step reveal" data-delay="1">
+          <div class="habitat-step-num">01</div>
+          <h4>Choose Your Birds</h4>
+          <p>Select the bird species you want to attract — from cardinals to hummingbirds.</p>
+        </div>
+        <div class="habitat-step reveal" data-delay="2">
+          <div class="habitat-step-num">02</div>
+          <h4>Describe Your Yard</h4>
+          <p>Tell us about sun exposure, soil type, and available space in your backyard.</p>
+        </div>
+        <div class="habitat-step reveal" data-delay="3">
+          <div class="habitat-step-num">03</div>
+          <h4>Get Your Plan</h4>
+          <p>Receive a curated list of feeders, houses, plants, and water features.</p>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top: 40px;" class="reveal">
+        <a href="/contact.html" class="btn btn-copper btn-lg btn-shine">Start Building</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Screen 6: Impact Dashboard ===== -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title reveal" style="margin-bottom: 60px;">
+        <div class="section-label" style="justify-content:center;"><div class="line"></div><span style="color: var(--copper);">Our Impact</span></div>
+        <h2>Together, We're Making a Difference</h2>
+      </div>
+      <div class="impact-grid">
+        <div class="impact-stat reveal" data-delay="1">
+          <div class="number" data-counter="15000">0</div>
+          <div class="label">Habitats Created</div>
+        </div>
+        <div class="impact-stat reveal" data-delay="2">
+          <div class="number" data-counter="120">0</div>
+          <div class="label">Bird Species Supported</div>
+        </div>
+        <div class="impact-stat reveal" data-delay="3">
+          <div class="number" data-counter="50">0</div>
+          <div class="label">States Served</div>
+        </div>
+        <div class="impact-stat reveal" data-delay="4">
+          <div class="number" data-counter="5000">0</div>
+          <div class="label">Acres Protected</div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top: 48px;" class="reveal">
+        <p style="color: rgba(245,240,230,0.6); font-size: 0.9rem; margin-bottom: 16px;">Every purchase supports bird conservation. We donate 1% of annual revenue to habitat preservation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Screen 7: Editorial Education ===== -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-title reveal">
+        <div class="section-label"><div class="line"></div><span>Learn & Grow</span></div>
+        <h2>Backyard Bird Journal</h2>
+        <p style="color: var(--gray-3); max-width: 560px; margin: 12px auto 0;">Expert guides and field notes to help you create the perfect backyard bird habitat.</p>
+      </div>
+      <div class="editorial-grid">
+        <a href="/article.html?id=1" class="editorial-card reveal" data-delay="1">
+          <div class="editorial-card-img"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500&q=80" alt="Attract birds" loading="lazy"></div>
+          <span class="editorial-card-tag beginner">Beginner</span>
+          <h4>How To Attract Birds To Your Backyard</h4>
+          <p>Five simple steps to transform your garden into a bird paradise.</p>
+          <div class="editorial-card-meta">5 min read · March 15, 2026</div>
+        </a>
+        <a href="/article.html?id=2" class="editorial-card reveal" data-delay="2">
+          <div class="editorial-card-img"><img src="https://images.unsplash.com/photo-1500964757637-c85e8a162699?w=500&q=80" alt="Feeders" loading="lazy"></div>
+          <span class="editorial-card-tag beginner">Beginner</span>
+          <h4>Best Bird Feeders For Beginners</h4>
+          <p>Our top picks for anyone starting their bird watching journey.</p>
+          <div class="editorial-card-meta">7 min read · March 10, 2026</div>
+        </a>
+        <a href="/article.html?id=3" class="editorial-card reveal" data-delay="3">
+          <div class="editorial-card-img"><img src="https://images.unsplash.com/photo-1486365227551-f3f90034a57c?w=500&q=80" alt="Habitat" loading="lazy"></div>
+          <span class="editorial-card-tag advanced">Advanced</span>
+          <h4>Create A Bird-Friendly Habitat</h4>
+          <p>Go beyond feeders — build a complete ecosystem for local species.</p>
+          <div class="editorial-card-meta">10 min read · March 5, 2026</div>
+        </a>
+      </div>
+      <div style="text-align:center; margin-top: 40px;" class="reveal">
+        <a href="/learn.html" class="btn btn-outline btn-lg">Read All Articles</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Screen 8: Newsletter + Mission ===== -->
+  <section class="section newsletter-section">
+    <div class="container">
+      <div class="newsletter-inner reveal">
+        <div class="section-label" style="justify-content:center;"><div class="line"></div><span style="color: var(--copper);">Join Our Community</span></div>
+        <h2>Get Birding Tips & Exclusive Offers</h2>
+        <p>Subscribe for seasonal feeding guides, new product alerts, and member-only discounts.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="newsletter-trust">
+          <div class="payment-icons" data-payment-strip></div>
+          <p>Secure checkout · 7-day returns · Shipped from Colorado</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>WildHaven</h3>
+          <span class="label-text">Bring Birds Home</span>
+          <p>Premium bird feeding, observation & habitat essentials. Based in Colorado, serving backyard bird enthusiasts nationwide.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.39C1.35 2.68.94 3.35.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.39 2.13.67.67 1.34 1.08 2.13 1.39.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.39.67-.67 1.08-1.34 1.39-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.39-2.13C21.32 1.35 20.65.94 19.86.63 19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0z"/></svg></a>
+            <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.08 3.16 9.43 7.63 11.18-.11-.95-.2-2.41.04-3.45.22-.94 1.4-5.97 1.4-5.97s-.36-.72-.36-1.78c0-1.67.97-2.92 2.18-2.92 1.03 0 1.52.77 1.52 1.7 0 1.03-.66 2.58-1 4.01-.28 1.2.6 2.18 1.78 2.18 2.14 0 3.78-2.26 3.78-5.51 0-2.88-2.07-4.9-5.03-4.9-3.43 0-5.44 2.57-5.44 5.23 0 1.04.4 2.15.9 2.75.1.12.11.23.08.35l-.33 1.36c-.05.22-.17.27-.4.16-1.49-.69-2.42-2.87-2.42-4.62 0-3.76 2.73-7.22 7.87-7.22 4.13 0 7.34 2.94 7.34 6.88 0 4.1-2.59 7.4-6.18 7.4-1.21 0-2.34-.63-2.73-1.37l-.74 2.83c-.27 1.03-1 2.33-1.49 3.12C9.57 23.83 10.77 24 12 24c6.63 0 12-5.37 12-12S18.63 0 12 0z"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3.02 3.02 0 00-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 00.5 6.2C0 8.08 0 12 0 12s0 3.92.5 5.8a3.02 3.02 0 002.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 002.12-2.14C24 15.92 24 12 24 12s0-3.92-.5-5.8zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="/shop.html?category=bird-feeding">Bird Feeding</a></li>
+            <li><a href="/shop.html?category=backyard-habitat">Backyard Habitat</a></li>
+            <li><a href="/shop.html?category=observation">Observation</a></li>
+            <li><a href="/shop.html?category=garden-nature">Garden Nature</a></li>
+            <li><a href="/shop.html?category=cleaning">Cleaning & Maintenance</a></li>
+            <li><a href="/shop.html">All Products</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="/about.html">About Us</a></li>
+            <li><a href="/learn.html">Learn</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+            <li><a href="/account.html">My Account</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="/policies/shipping.html">Shipping Policy</a></li>
+            <li><a href="/policies/returns.html">Return Policy</a></li>
+            <li><a href="/policies/privacy.html">Privacy Policy</a></li>
+            <li><a href="/policies/terms.html">Terms of Service</a></li>
+            <li><a href="/policies/refund.html">Refund Policy</a></li>
+            <li><a href="/policies/faq.html">FAQ</a></li>
+            <li><a href="/policies/accessibility.html">Accessibility</a></li>
+            <li><a href="/policies/warranty.html">Warranty</a></li><li><a href="/policies/cookie.html">Cookie Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="/contact.html">Help Center</a></li>
+            <li><a href="/policies/faq.html">FAQs</a></li>
+            <li><a href="/policies/shipping.html">Track Order</a></li>
+            <li><a href="/contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p><a href="/policies/privacy.html#donotsell" style="color:rgba(245,240,230,0.6);text-decoration:underline;">Do Not Sell My Personal Information</a> | &copy; 2026 WildHaven LLC. All rights reserved. Denver, Colorado 80202.</p>
+        <div class="footer-bottom-payment" data-payment-strip></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Cart Drawer ===== -->
+  <div class="overlay"></div>
+  <div class="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3>Your Cart</h3>
+      <button class="cart-drawer-close" onclick="Cart.closeDrawer()">
+        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="cart-drawer-body"></div>
+    <div class="cart-drawer-footer"></div>
+  </div>
+
+  <!-- ===== Scripts ===== -->
+  <script src="/assets/js/api.js"></script>
+  <script src="/assets/js/cart.js"></script>
+  <script src="/assets/js/auth.js"></script>
+  <script src="/assets/js/animations.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script>
+    // ===== Navbar transparent-to-solid on scroll =====
+    const navbar = document.getElementById('navbar');
+    const heroBg = document.getElementById('heroBg');
+    const scrollProgress = document.getElementById('scrollProgress');
+
+    window.addEventListener('scroll', () => {
+      const scrolled = window.pageYOffset;
+      const heroHeight = window.innerHeight;
+
+      // Navbar transparency
+      if (scrolled > heroHeight * 0.6) {
+        navbar.classList.remove('transparent');
+        navbar.classList.add('solid');
+      } else {
+        navbar.classList.add('transparent');
+        navbar.classList.remove('solid');
+      }
+
+      // Hero parallax
+      if (scrolled < heroHeight && heroBg) {
+        heroBg.style.transform = `translateY(${scrolled * 0.4}px)`;
+      }
+
+      // Scroll progress
+      const docHeight = document.body.scrollHeight - window.innerHeight;
+      const progress = (scrolled / docHeight) * 100;
+      scrollProgress.style.width = progress + '%';
+    }, { passive: true });
+
+    // ===== Season panel auto-rotate =====
+    const seasonPanels = document.querySelectorAll('.season-panel');
+    const seasonDots = document.querySelectorAll('.season-dot');
+    let currentSeason = 0;
+
+    function showSeason(idx) {
+      seasonPanels.forEach(p => p.classList.remove('active'));
+      seasonDots.forEach(d => d.classList.remove('active'));
+      seasonPanels[idx].classList.add('active');
+      seasonDots[idx].classList.add('active');
+      currentSeason = idx;
+    }
+
+    seasonDots.forEach(dot => {
+      dot.addEventListener('click', () => showSeason(parseInt(dot.dataset.idx)));
+    });
+
+    // Auto-rotate every 5 seconds
+    setInterval(() => {
+      currentSeason = (currentSeason + 1) % seasonPanels.length;
+      showSeason(currentSeason);
+    }, 5000);
+
+    // ===== Generate seasonal particles =====
+    function createParticles(containerId, className, count) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+      for (let i = 0; i < count; i++) {
+        const p = document.createElement('div');
+        p.className = 'particle ' + className;
+        p.style.left = Math.random() * 100 + '%';
+        p.style.animationDelay = Math.random() * 12 + 's';
+        p.style.animationDuration = (8 + Math.random() * 8) + 's';
+        container.appendChild(p);
+      }
+    }
+    createParticles('springParticles', 'spring', 8);
+    createParticles('summerParticles', 'summer', 12);
+    createParticles('autumnParticles', 'autumn', 8);
+    createParticles('winterParticles', 'winter', 15);
+
+    // ===== Render best sellers as scene-based products =====
+    document.addEventListener('DOMContentLoaded', async () => {
+      const container = document.getElementById('bestseller-grid');
+      if (!container) return;
+      const products = await loadProducts();
+      const bestSellers = products.filter(p => p.badge === 'Best Seller').slice(0, 4);
+      const display = bestSellers.length >= 4 ? bestSellers : products.slice(0, 4);
+
+      container.innerHTML = display.map((p, i) => {
+        const reverse = i % 2 === 1;
+        return `
+          <div class="scene-product ${reverse ? 'scene-product-reverse' : ''} reveal">
+            <div class="scene-product-img" onclick="window.location.href='/product.html?id=${p.id || p.sku}'" style="cursor:pointer;">
+              <img src="${p.images ? p.images[0] : (p.image || '')}" alt="${p.name}" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&q=80'">
+            </div>
+            <div class="scene-product-info">
+              <span class="label-text">${p.category || 'Featured'}</span>
+              <h3>${p.name}</h3>
+              <div class="scene-price">$${p.price.toFixed(2)}${p.oldPrice ? `<span class="old">$${p.oldPrice.toFixed(2)}</span>` : ''}</div>
+              <p class="scene-desc">${p.description ? p.description.substring(0, 140) + '...' : 'Premium quality product designed for your backyard bird sanctuary.'}</p>
+              <div style="display:flex; gap:8px;">
+                <button class="btn btn-primary" onclick="addToCartFromCard('${p.id || p.sku}')">Add to Cart</button>
+                <a href="/product.html?id=${p.id || p.sku}" class="btn btn-outline">View Details</a>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Re-observe reveal elements
+      document.querySelectorAll('.reveal:not(.active)').forEach(el => {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach(e => {
+            if (e.isIntersecting) { e.target.classList.add('active'); obs.unobserve(e.target); }
+          });
+        }, { threshold: 0.1 });
+        obs.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>
