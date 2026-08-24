@@ -24,29 +24,6 @@
     }
   },
   {
-    "id": "hf001",
-    "sku": "WH-HF-001",
-    "name": "Cedar Hanging Tube Feeder",
-    "category": "Bird Feeding",
-    "categorySlug": "bird-feeding",
-    "subcategory": "Hanging Feeders",
-    "subcategorySlug": "hanging-feeders",
-    "price": 44.99,
-    "rating": 4.6,
-    "reviewCount": 289,
-    "badge": "",
-    "images": [
-      "/assets/images/products/WH-HF-001.jpg"
-    ],
-    "description": "Beautiful cedar wood tube feeder with metal mesh. Attracts finches, chickadees, and nuthatches.",
-    "specs": {
-      "Material": "Cedar + Metal",
-      "Capacity": "4 cups",
-      "Mounting": "Hanging chain",
-      "Dimensions": "12 x 8 x 8 inches"
-    }
-  },
-  {
     "id": "hf003",
     "sku": "WH-HF-003",
     "name": "Multi-Port Tube Feeder",
@@ -83,7 +60,7 @@
     "reviewCount": 132,
     "badge": "",
     "images": [
-      "/assets/images/products/WH-HF-004.jpg"
+      "https://cdn.shopify.com/s/files/1/0156/3796/files/WWCF23_7.E5.jpg?v=1773421475"
     ],
     "description": "Open platform feeder with mesh bottom for drainage. Attracts ground-feeding birds like cardinals and sparrows.",
     "specs": {
@@ -106,8 +83,7 @@
     "reviewCount": 156,
     "badge": "",
     "images": [
-      "/assets/images/products/WH-SP-004.jpg",
-      "/assets/images/products/WH-SP-004_2.jpg"
+      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/aspects-super-dome.jpg?v=1683740479"
     ],
     "description": "Clear dome baffle prevents squirrels from reaching hanging feeders. Weather-resistant polycarbonate.",
     "specs": {
@@ -129,8 +105,7 @@
     "reviewCount": 412,
     "badge": "Best Seller",
     "images": [
-      "/assets/images/products/WH-PF-001.jpg",
-      "/assets/images/products/WH-PF-001_2.jpg"
+      "https://cdn.shopify.com/s/files/1/0156/3796/files/WWCF28_7_1afed92d-36f5-494a-8b69-0c28b2f83af2.jpg?v=1773421496"
     ],
     "description": "Handcrafted cedar wood feeder with copper accents. Built to last decades. A stunning centerpiece for your garden.",
     "specs": {
@@ -143,7 +118,7 @@
   {
     "id": "pf003",
     "sku": "WH-PF-003",
-    "name": "Ornamental Wooden Feeder",
+    "name": "Cedar Peanut Butter Feeder with Roof",
     "category": "Bird Feeding",
     "categorySlug": "bird-feeding",
     "subcategory": "Premium Wooden",
@@ -154,8 +129,7 @@
     "reviewCount": 98,
     "badge": "Sale",
     "images": [
-      "/assets/images/products/WH-PF-003.jpg",
-      "/assets/images/products/WH-PF-003_2.jpg"
+      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/8320GRN-A.webp?v=1781540706"
     ],
     "description": "Decorative wooden feeder with Victorian-style detailing. Hand-painted finish. A garden showpiece.",
     "specs": {
@@ -248,7 +222,7 @@
     "reviewCount": 412,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/products/Mealworm-Feeder-For-Deck-Ground_89c21a1e-d19a-43cb-bf61-f3bee00b720c.jpg?v=1668901988"
+      "https://cdn.shopify.com/s/files/1/0623/7975/3692/files/product-media-279771_ed1eea41-4b7b-4ba2-b441-ef07887bd3b3.jpg?v=1770049333"
     ],
     "description": "Durable stainless steel seed scoop with ergonomic handle. Makes filling feeders quick and easy.",
     "specs": {
@@ -292,8 +266,7 @@
     "reviewCount": 267,
     "badge": "",
     "images": [
-      "/assets/images/products/WH-AS-003.jpg",
-      "/assets/images/products/WH-AS-003_2.jpg"
+      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/4ARM_1.png?v=1774706462"
     ],
     "description": "5-piece pole system with auger base for stability. Includes hooks for multiple feeders.",
     "specs": {
@@ -315,7 +288,7 @@
     "reviewCount": 198,
     "badge": "",
     "images": [
-      "/assets/images/products/WH-AS-004_2.png"
+      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/4875.webp?v=1726496060"
     ],
     "description": "Mesh sock feeder designed for nyjer seed. Perfect for attracting goldfinches and siskins.",
     "specs": {
@@ -614,7 +587,7 @@
     "reviewCount": 189,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/Whitetail_Deer_Nesting_Birdhouse_2.jpg?v=1763572805"
+      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/9122BLUE-A.webp?v=1781538799"
     ],
     "description": "Perfectly sized for chickadees. Small entrance protects from larger birds and predators.",
     "specs": {
@@ -741,7 +714,7 @@
   {
     "id": "ha001",
     "sku": "WH-HA-001",
-    "name": "Natural Cedar Perch Station",
+    "name": "4-Hook Hummingbird Feeding and Perch Station Kit",
     "category": "Backyard Habitat",
     "categorySlug": "backyard-habitat",
     "subcategory": "Habitat Accessories",
@@ -751,7 +724,7 @@
     "reviewCount": 112,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/Perch_Ponder_Copper_Birdbath_-_Tranquil_Retreat.png?v=1743430374"
+      "https://cdn.shopify.com/s/files/1/0642/1903/files/1_1664246d-8ecf-41bf-a29b-4e38b8824658.png?v=1776712616"
     ],
     "description": "Natural cedar perch station with multiple branches. Birds love resting and surveying their territory.",
     "specs": {
@@ -796,7 +769,7 @@
     "reviewCount": 78,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/1.jpg?v=1773170115"
+      "https://cdn.shopify.com/s/files/1/0642/1903/files/64__Contemporary_Black_Metal_Trellis_5_a76eb1c7-b434-4a46-b704-146361706f8a.png?v=1741365285"
     ],
     "description": "Decorative trellis for climbing plants. Creates natural bird shelter and habitat.",
     "specs": {
@@ -808,17 +781,17 @@
   {
     "id": "ha004",
     "sku": "WH-HA-004",
-    "name": "Brush Pile Habitat Kit",
-    "category": "Backyard Habitat",
-    "categorySlug": "backyard-habitat",
-    "subcategory": "Habitat Accessories",
-    "subcategorySlug": "habitat-accessories",
+    "name": "Kiwibit Smart Bird Feeder Complete DIY Accessory Kit",
+    "category": "Bird Feeding",
+    "categorySlug": "bird-feeding",
+    "subcategory": "Accessories",
+    "subcategorySlug": "accessories",
     "price": 29.99,
     "rating": 4.3,
     "reviewCount": 45,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/5832RR_zoom.jpg?v=1721099805"
+      "https://kiwibit.com/cdn/shop/files/kb_addons-kiwibit-beako_2000x2000_1.jpg?v=1761806400"
     ],
     "description": "Create a natural shelter for ground-feeding birds. Includes branches and natural materials.",
     "specs": {
@@ -839,7 +812,7 @@
     "reviewCount": 267,
     "badge": "Best Seller",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/9780544026926_47c44836-845c-4aaf-a587-e443c8396f3a.webp?v=1765567913"
+      "https://www.wayzgoose.com/cdn/shop/files/wayzgoose_Bird_Watching_Log_Book_Cover_Crop.jpg?v=1777284713&width=1946"
     ],
     "description": "Hardcover leather journal for tracking bird sightings. Includes species checklist and season tracker.",
     "specs": {
@@ -861,7 +834,7 @@
     "reviewCount": 189,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/9781328771438.webp?v=1765568285"
+      "https://shaw-concepts.com/cdn/shop/files/RNR_SMALL_TAN.png?v=1714745411&width=416"
     ],
     "description": "Pocket-sized waterproof notebook for field notes. Write in any weather.",
     "specs": {
@@ -883,7 +856,7 @@
     "reviewCount": 134,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/products/BWD407_smll.jpeg?v=1423114627"
+      "https://namastaynature.com/cdn/shop/products/birdwatchinglogbookjournalwithfeathercover_300x.jpg?v=1679862038"
     ],
     "description": "Dedicated log book with date, location, species, and notes fields for serious birders.",
     "specs": {
@@ -895,7 +868,7 @@
   {
     "id": "ob004",
     "sku": "WH-OB-004",
-    "name": "Illustrated Bird Journal",
+    "name": "BirdNote Journal",
     "category": "Observation",
     "categorySlug": "observation",
     "subcategory": "Journals",
@@ -906,7 +879,7 @@
     "reviewCount": 98,
     "badge": "Sale",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/AZqnfdoZLI2YBsZbbAC-Aw-AZqnfdoZ4bcSPvRHMJ8cyg.jpg?v=1763746655"
+      "https://images3.penguinrandomhouse.com/smedia/9781632172846"
     ],
     "description": "Journal with beautiful bird illustrations and space for sketches and observations.",
     "specs": {
@@ -972,7 +945,7 @@
     "reviewCount": 178,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/FeederBirdsoftheNortheast1.jpg?v=1697637775"
+      "https://shop.bl.uk/cdn/shop/products/9780712305129WEB.jpg?v=1607101503&width=416"
     ],
     "description": "Audio guide with calls and songs of 100 common birds. Digital download included.",
     "specs": {
@@ -994,7 +967,7 @@
     "reviewCount": 145,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/SouthDakotaBirds1.jpg?v=1697643456"
+      "https://www.sibleyguides.com/wp-content/uploads/Flashcards_cover.jpg"
     ],
     "description": "Set of 50 flash cards with bird photos on front and facts on back. Great for kids and beginners.",
     "specs": {
@@ -1016,7 +989,7 @@
     "reviewCount": 234,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/MinnesotaBirds1.jpg?v=1697642090"
+      "https://mavenbuilt.com/cdn/shop/products/Neck_strap_06_250x.jpg?v=1587503001"
     ],
     "description": "Comfortable padded strap for binoculars. Reduces neck strain during long birding sessions.",
     "specs": {
@@ -1038,8 +1011,7 @@
     "reviewCount": 112,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/Hummingbirds1.jpg?v=1697640907",
-      "/assets/images/products/WH-FA-002_2.jpg"
+      "https://prospectors.com.au/cdn/shop/files/Rite_in_the_Rain_Monsoon_Dirtbag_Pouch_-_No._P970.jpg?v=1767835284&width=1000"
     ],
     "description": "Waterproof pouch for carrying field guides and notebooks. Belt clip included.",
     "specs": {
@@ -1051,24 +1023,23 @@
   {
     "id": "fa003",
     "sku": "WH-FA-003",
-    "name": "Birding Hip Pack",
+    "name": "Birding Optics Hip Bag",
     "category": "Observation",
     "categorySlug": "observation",
     "subcategory": "Field Accessories",
     "subcategorySlug": "field-accessories",
-    "price": 34.99,
+    "price": 169.0,
     "rating": 4.6,
     "reviewCount": 167,
-    "badge": "New",
+    "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/Birding1011.jpg?v=1697662349",
-      "/assets/images/products/WH-FA-003_2.jpg"
+      "https://static1.squarespace.com/static/568e8eb8c647ad13aee47c8f/5d9dfa0aaae814110d7562f5/6777f20e36805a69deadc598/1761682054987/Gramm%2BTourpacking_Lenses%2BHip%2BBag_.jpg?format=1500w"
     ],
-    "description": "Compact hip pack with multiple pockets for journal, guide, phone, and snacks.",
+    "description": "A padded hip bag built for birding optics, with rapid access for binoculars or a compact camera setup.",
     "specs": {
-      "Material": "Canvas",
-      "Pockets": "5",
-      "Size": "10 x 6 x 4 inches"
+      "Capacity": "Large binoculars or compact camera kit",
+      "Protection": "Padded compartment",
+      "Organization": "2 removable foam dividers"
     }
   },
   {
@@ -1084,8 +1055,7 @@
     "reviewCount": 198,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/ss-ortu-m-4pk.jpg?v=1718829271",
-      "/assets/images/products/WH-FA-004_2.jpg"
+      "https://paddlenorth.com/cdn/shop/files/PaddlePouchPhoneCase_1_2e9da558-46d6-4f8f-a8f9-7e4608f160eb.jpg?v=1779389903&width=1512"
     ],
     "description": "Waterproof phone case with neck lanyard. Take bird photos in any weather.",
     "specs": {
@@ -1131,8 +1101,7 @@
     "reviewCount": 56,
     "badge": "Sale",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/BirdFeedingBasics1.jpg?v=1697645829",
-      "/assets/images/products/WH-FA-006_2.jpg"
+      "https://stealthbirding.co.uk/cdn/shop/files/buteo-photo-gear-schuiltent-buteo-mark-iii-bruin-full-720150-01-45291-545.jpg?v=1758906736&width=1080"
     ],
     "description": "Pop-up camouflage hide tent for bird photography. Lightweight and portable.",
     "specs": {
@@ -1200,8 +1169,7 @@
     "reviewCount": 267,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/2997KIT.webp?v=1780677312",
-      "/assets/images/products/WH-GN-003_2.jpg"
+      "https://cdn.shopify.com/s/files/1/0607/5845/8508/files/39fd7ced4b6d5c2cf9fe5bc1a7e2c88f9a46601dfae2e760f674e9a8d7d212d0.webp?v=1740610434"
     ],
     "description": "Seed mix of 20 native wildflowers that attract butterflies and bees. Covers 100 sq ft.",
     "specs": {
@@ -1259,7 +1227,7 @@
   {
     "id": "gn006",
     "sku": "WH-GN-006",
-    "name": "Bee Watering Station",
+    "name": "Bee Water Feeder",
     "category": "Garden Nature",
     "categorySlug": "garden-nature",
     "subcategory": "Pollinator",
@@ -1269,7 +1237,7 @@
     "reviewCount": 98,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/CovesideSolitaryBeeHouse.jpg?v=1764003663"
+      "https://www.plantnmore.com/cdn/shop/products/beefeeder_9386b117-4937-44f6-aed8-669fcae686c2.jpg?v=1640071819"
     ],
     "description": "Shallow watering station with pebbles for bees to safely drink. Ceramic construction.",
     "specs": {
@@ -1304,7 +1272,7 @@
   {
     "id": "gn008",
     "sku": "WH-GN-008",
-    "name": "Garden Stone Bird Sign",
+    "name": "Welcome to Our Nest Stepping Stone",
     "category": "Garden Nature",
     "categorySlug": "garden-nature",
     "subcategory": "Nature Decor",
@@ -1314,8 +1282,7 @@
     "reviewCount": 156,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/stacked-stone-garden-border-section.png?v=1742995584",
-      "/assets/images/products/WH-GN-008_2.png"
+      "https://cdn.shopify.com/s/files/1/0642/1903/files/CopyofD-GC-GE503.png?v=1769110942"
     ],
     "description": "Hand-painted stone garden sign: 'Bird Sanctuary.' Weatherproof for outdoor display.",
     "specs": {
@@ -1327,7 +1294,7 @@
   {
     "id": "gn009",
     "sku": "WH-GN-009",
-    "name": "Copper Rain Gauge",
+    "name": "Cardinal Rain Gauge",
     "category": "Garden Nature",
     "categorySlug": "garden-nature",
     "subcategory": "Nature Decor",
@@ -1337,8 +1304,7 @@
     "reviewCount": 89,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/Bluebird_Enjoying_Copper_Birdbath.png?v=1741614502",
-      "/assets/images/products/WH-GN-009_2.jpg"
+      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/GE412_zoom.jpg?v=1721108500"
     ],
     "description": "Elegant copper rain gauge with garden stake. Track rainfall for your habitat.",
     "specs": {
@@ -1350,7 +1316,7 @@
   {
     "id": "gn010",
     "sku": "WH-GN-010",
-    "name": "Solar Garden Path Lights (4pk)",
+    "name": "Luminites Solar String Lights",
     "category": "Garden Nature",
     "categorySlug": "garden-nature",
     "subcategory": "Nature Decor",
@@ -1361,8 +1327,7 @@
     "reviewCount": 178,
     "badge": "Sale",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/1_5bbf307c-84f7-4ab3-a676-2681b4c34828.jpg?v=1773247936",
-      "/assets/images/products/WH-GN-010_2.jpg"
+      "https://cdn.shopify.com/s/files/1/0770/9032/4705/files/11964_5.webp?v=1774965064"
     ],
     "description": "Warm LED solar path lights. Perfect for illuminating garden paths. Set of 4.",
     "specs": {
@@ -1442,7 +1407,7 @@
   {
     "id": "cm002",
     "sku": "WH-CM-002",
-    "name": "Complete Feeder Cleaning Kit",
+    "name": "Birds Choice Bird Feeder and Bird House Cleaner",
     "category": "Cleaning & Maintenance",
     "categorySlug": "cleaning",
     "subcategory": "Cleaning",
@@ -1453,7 +1418,7 @@
     "reviewCount": 198,
     "badge": "Sale",
     "images": [
-      "/assets/images/products/WH-CM-002.png"
+      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/Option_1000x1000_c39af411-c6e5-4320-84b2-38ab0daa9e68.png?v=1737735284"
     ],
     "description": "Everything you need: brushes, scraper, gloves, and eco-friendly cleaning solution.",
     "specs": {
@@ -1496,7 +1461,7 @@
     "reviewCount": 212,
     "badge": "New",
     "images": [
-      "/assets/images/products/WH-CM-004.png"
+      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/98556_A.webp?v=1778614113"
     ],
     "description": "Plant-based, non-toxic cleaner for bird feeders and baths. Safe for birds and the environment.",
     "specs": {
@@ -1530,7 +1495,7 @@
   {
     "id": "cm006",
     "sku": "WH-CM-006",
-    "name": "Replacement Suction Cups (4pk)",
+    "name": "Window Suction Cups, Set of 6",
     "category": "Cleaning & Maintenance",
     "categorySlug": "cleaning",
     "subcategory": "Replacement Parts",
@@ -1540,7 +1505,7 @@
     "reviewCount": 134,
     "badge": "",
     "images": [
-      "/assets/images/products/WH-CM-006.png"
+      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/20060KR_zoom.jpg?v=1721100425"
     ],
     "description": "Heavy-duty replacement suction cups for window feeders. 4-pack.",
     "specs": {
@@ -1562,8 +1527,7 @@
     "reviewCount": 67,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/products/npcf08-birds-choice-baffle-for-classic-feeder-rev.jpg?v=1642445023",
-      "/assets/images/products/WH-CM-007_2.jpg"
+      "https://cdn.shopify.com/s/files/1/0589/4642/0906/products/npcf06-perch-kit-for-classic-feeders.jpg?v=1635262403"
     ],
     "description": "Metal perch replacements for tube and hopper feeders. Universal fit. 6-pack.",
     "specs": {
@@ -1575,7 +1539,7 @@
   {
     "id": "cm008",
     "sku": "WH-CM-008",
-    "name": "Airtight Seed Storage Container",
+    "name": "Vittles Vault Bird Seed Storage Container",
     "category": "Cleaning & Maintenance",
     "categorySlug": "cleaning",
     "subcategory": "Storage",
@@ -1585,7 +1549,7 @@
     "reviewCount": 278,
     "badge": "Best Seller",
     "images": [
-      "/assets/images/products/WH-CM-008.png"
+      "https://www.petmate.com/cdn/shop/files/4538.GRANITE_STONE.jpg?v=1701973547"
     ],
     "description": "Airtight, waterproof container keeps bird seed fresh and pest-free. Holds up to 15 lbs.",
     "specs": {
@@ -1619,7 +1583,7 @@
   {
     "id": "cm010",
     "sku": "WH-CM-010",
-    "name": "Large Seed Storage Bin - 25lb",
+    "name": "KCT Airtight Bird Food Storage Containers with Scoop",
     "category": "Cleaning & Maintenance",
     "categorySlug": "cleaning",
     "subcategory": "Storage",
@@ -1630,7 +1594,7 @@
     "reviewCount": 134,
     "badge": "Sale",
     "images": [
-      "/assets/images/products/WH-CM-010.png"
+      "https://www.kctdirect.co.uk/cdn/shop/files/721cf32d-ea72-491e-99e9-8ad231118a39_4944c84a-9233-4f3e-8e24-04b52f7c20f3.jpg?v=1739195668"
     ],
     "description": "Large-capacity storage bin for bulk seed. Wheels for easy mobility. Locking lid.",
     "specs": {
@@ -1642,7 +1606,7 @@
   {
     "id": "cm011",
     "sku": "WH-CM-011",
-    "name": "Feeder Scraper Tool",
+    "name": "Complete Bird Hygiene Cleaning Kit",
     "category": "Cleaning & Maintenance",
     "categorySlug": "cleaning",
     "subcategory": "Cleaning",
@@ -1652,8 +1616,7 @@
     "reviewCount": 78,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/lg-quickclean.jpg?v=1683667191",
-      "/assets/images/products/WH-CM-011_2.jpg"
+      "https://www.gardenbird.co.uk/media/catalog/product/h/y/hygiene_kit_b.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265"
     ],
     "description": "Angled scraper tool for removing stuck seed and debris from feeder corners.",
     "specs": {
@@ -1710,17 +1673,17 @@
   {
     "id": "cm014",
     "sku": "WH-CM-014",
-    "name": "Feeder Roof Replacement",
-    "category": "Cleaning & Maintenance",
-    "categorySlug": "cleaning",
-    "subcategory": "Replacement Parts",
-    "subcategorySlug": "replacement-parts",
+    "name": "Kiwibit Smart Bird Feeder Solar Roof Replacement",
+    "category": "Bird Feeding",
+    "categorySlug": "bird-feeding",
+    "subcategory": "Accessories",
+    "subcategorySlug": "accessories",
     "price": 14.99,
     "rating": 4.4,
     "reviewCount": 34,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/SCR-15.188X12.188_WBURFT300_SNFT300-Screen_DIMS-Adst-Rev.jpg?v=1709229847"
+      "https://kiwibit.com/cdn/shop/files/KB_beako_solar_roof_addon_brown__260121.jpg?v=1771927782"
     ],
     "description": "Universal cedar roof replacement for wooden feeders. Pre-drilled mounting holes.",
     "specs": {
@@ -1754,7 +1717,7 @@
   {
     "id": "cm016",
     "sku": "WH-CM-016",
-    "name": "Disposable Feeder Liners (20pk)",
+    "name": "White Bird Cage Paper Liners, 7 Count",
     "category": "Cleaning & Maintenance",
     "categorySlug": "cleaning",
     "subcategory": "Cleaning",
@@ -1764,7 +1727,7 @@
     "reviewCount": 98,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/Option_1000x1000_c39af411-c6e5-4320-84b2-38ab0daa9e68.png?v=1737735284"
+      "https://www.quillandroost.com/cdn/shop/files/bird-cage-liners-for-easy-clean-up-20-x-18-648743_1200x1199.jpg?v=1712804857"
     ],
     "description": "Biodegradable liners for hopper feeders. Makes cleaning quick and easy. 20-pack.",
     "specs": {
@@ -1786,8 +1749,7 @@
     "reviewCount": 234,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/ANTGHF8-AM-A.webp?v=1780681155",
-      "/assets/images/products/WH-CM-017_2.jpg"
+      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/WWMOAT-1-C-PDQ.webp?v=1781282543"
     ],
     "description": "Ant-proof moat that hangs above hummingbird feeders. Fill with water to block ants.",
     "specs": {
@@ -1843,7 +1805,7 @@
   {
     "id": "cm020",
     "sku": "WH-CM-020",
-    "name": "Mini Seed Storage Container - 5lb",
+    "name": "SureFill Super Tote",
     "category": "Cleaning & Maintenance",
     "categorySlug": "cleaning",
     "subcategory": "Storage",
@@ -1853,8 +1815,7 @@
     "reviewCount": 167,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/Steel_Firewood_Storage_Log_Loop_-_Indoor_Fireplace_Setting.png?v=1741612979",
-      "/assets/images/products/WH-CM-020_2.png"
+      "https://duncraft.com/cdn/shop/files/CB100P_zoom.jpg?crop=center&height=1200&v=1721102671&width=1200"
     ],
     "description": "Compact airtight container for small seed quantities. Perfect for apartments. Holds 5 lbs.",
     "specs": {
@@ -1900,8 +1861,7 @@
     "reviewCount": 89,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/1L5A2420.jpg?v=1736179173",
-      "/assets/images/products/WH-BH-007_2.jpg"
+      "https://c1.neweggimages.com/productimage/nb640/A928D23042715K6O641.jpg"
     ],
     "description": "Whimsical teapot-shaped bird house. Hand-painted ceramic with drainage. A garden conversation piece.",
     "specs": {
@@ -1947,8 +1907,7 @@
     "reviewCount": 198,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/OGVC-BRUA.webp?v=1784579931",
-      "/assets/images/products/WH-OB-010_2.jpg"
+      "https://quillandfinch.com/cdn/shop/files/Quill-and-Finch-072025-002.jpg?v=1753388826&width=1445"
     ],
     "description": "Premium leather life list journal. Track every species you've ever seen. Beautiful embossed cover.",
     "specs": {
@@ -1958,34 +1917,9 @@
     }
   },
   {
-    "id": "ob011",
-    "sku": "WH-OB-011",
-    "name": "Compact Birding Backpack",
-    "category": "Observation",
-    "categorySlug": "observation",
-    "subcategory": "Field Accessories",
-    "subcategorySlug": "field-accessories",
-    "price": 49.99,
-    "oldPrice": 64.99,
-    "rating": 4.7,
-    "reviewCount": 145,
-    "badge": "Sale",
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/OGB-BRD.webp?v=1772141489",
-      "/assets/images/products/WH-OB-011_2.jpg"
-    ],
-    "description": "Lightweight daypack designed for birders. Padded binocular pocket, hydration compatible.",
-    "specs": {
-      "Material": "Ripstop nylon",
-      "Capacity": "20L",
-      "Pockets": "8",
-      "Hydration": "Compatible"
-    }
-  },
-  {
     "id": "ob012",
     "sku": "WH-OB-012",
-    "name": "Bird Sound Recorder",
+    "name": "Song Meter Micro 2 Acoustic Recorder",
     "category": "Observation",
     "categorySlug": "observation",
     "subcategory": "Field Accessories",
@@ -1995,7 +1929,7 @@
     "reviewCount": 78,
     "badge": "New",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/51sv9QU9FiL.jpg?v=1763143239"
+      "https://www.wildlifeacoustics.com/uploads/products/song-meter-micro-2/_800x418_fit_center-center_82_none/micro-018-fullspace.png?mtime=1773239584"
     ],
     "description": "Digital recorder for capturing bird songs. 8GB storage, directional microphone. USB transfer.",
     "specs": {
@@ -2030,7 +1964,7 @@
   {
     "id": "ob014",
     "sku": "WH-OB-014",
-    "name": "Seasonal Migration Tracker",
+    "name": "2026 Birds Illustrated Wall Calendar",
     "category": "Observation",
     "categorySlug": "observation",
     "subcategory": "Guides",
@@ -2040,8 +1974,7 @@
     "reviewCount": 123,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/L0021.webp?v=1761161908",
-      "/assets/images/products/WH-OB-014_2.jpg"
+      "https://www.turningtruestudios.com/cdn/shop/files/IMG_6461.jpg?v=1762206647"
     ],
     "description": "Wall chart tracking bird migration patterns across North America by season. Laminated.",
     "specs": {
@@ -2063,8 +1996,7 @@
     "reviewCount": 67,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/OGO-BL.webp?v=1772140351",
-      "/assets/images/products/WH-OB-015_2.jpg"
+      "https://www.cognitivesurplus.eu/cdn/shop/products/Pads_Bird.jpg?v=1692662410&width=160"
     ],
     "description": "Tear-off checklist notepads for daily bird sightings. 100 sheets per pad. Set of 3.",
     "specs": {
@@ -2086,7 +2018,7 @@
     "reviewCount": 145,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/CopyofD-GC-BFBWA07.png?v=1769182986"
+      "https://naturenurture.shop/cdn/shop/products/LadybugHouse_1200x1200.webp?v=1680055576"
     ],
     "description": "Wooden ladybug house for natural pest control. Ladybugs eat aphids and protect your garden.",
     "specs": {
@@ -2154,8 +2086,7 @@
     "reviewCount": 89,
     "badge": "",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/1_93b56c0f-a1e1-45da-8fc2-3fcc96d5ea2d.jpg?v=1773256145",
-      "/assets/images/products/WH-GN-016_2.jpg"
+      "https://cdn.shopify.com/s/files/1/0642/1903/products/Frogilo-Toad-House.jpg?v=1489299167"
     ],
     "description": "Ceramic toad house for natural garden pest control. Toads eat slugs and insects.",
     "specs": {
@@ -2190,7 +2121,7 @@
   {
     "id": "gn018",
     "sku": "WH-GN-018",
-    "name": "Firefly Habitat Kit",
+    "name": "Garden Solitary Bee Habitat",
     "category": "Garden Nature",
     "categorySlug": "garden-nature",
     "subcategory": "Pollinator",
@@ -2200,8 +2131,7 @@
     "reviewCount": 67,
     "badge": "New",
     "images": [
-      "https://cdn.shopify.com/s/files/1/0642/1903/files/1_c5fe9bf8-9f80-48cd-8333-8bac6fa5578e.jpg?v=1773171890",
-      "/assets/images/products/WH-GN-018_2.jpg"
+      "https://cdn.shopify.com/s/files/1/0642/1903/files/CovesideSolitaryBeeHouse.jpg?v=1764003663"
     ],
     "description": "Create a firefly-friendly habitat with this kit. Includes native plant seeds and habitat guide.",
     "specs": {

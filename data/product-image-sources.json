@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Curated primary-image provenance for catalog cards corrected in the 2026-08 visual audit.",
+  "sources": [
+    {
+      "id": "hf004",
+      "title": "Cedar Hanging Platform Feeder",
+      "productUrl": "https://www.natureswaybirds.com/products/hanging-platform-feeder-model-wwcf23-1",
+      "image": "https://cdn.shopify.com/s/files/1/0156/3796/files/WWCF23_7.E5.jpg?v=1773421475"
+    },
+    {
+      "id": "sp004",
+      "title": "Super-Dome Squirrel Baffle",
+      "productUrl": "https://birdschoice.com/products/super-dome-squirrel-baffle",
+      "image": "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/aspects-super-dome.jpg?v=1683740479"
+    },
+    {
+      "id": "pf001",
+      "title": "Cedar 3 QT Hopper Feeder with 2 Suet Cages",
+      "productUrl": "https://www.natureswaybirds.com/products/3-qt-hopper-feeder-w-2-suet-cages-model-wwcf28",
+      "image": "https://cdn.shopify.com/s/files/1/0156/3796/files/WWCF28_7_1afed92d-36f5-494a-8b69-0c28b2f83af2.jpg?v=1773421496"
+    },
+    {
+      "id": "pf003",
+      "title": "Cedar Peanut Butter Feeder with Roof",
+      "productUrl": "https://duncraft.com/products/cedar-peanut-butter-feeder-with-roof",
+      "image": "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/8320GRN-A.webp?v=1781540706"
+    },
+    {
+      "id": "as001",
+      "title": "Heath Large Stainless Steel Bird Seed Scoop",
+      "productUrl": "https://pigcreekfeedsc.com/products/heath-large-stainless-steel-bird-seed-scoop",
+      "image": "https://cdn.shopify.com/s/files/1/0623/7975/3692/files/product-media-279771_ed1eea41-4b7b-4ba2-b441-ef07887bd3b3.jpg?v=1770049333"
+    },
+    {
+      "id": "as003",
+      "title": "4 Arm Complete Bird Feeder Pole Set with Squirrel Baffle",
+      "productUrl": "https://birdschoice.com/products/erva-4-arm-complete-bird-feeder-pole-set-with-squirrel-baffle",
+      "image": "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/4ARM_1.png?v=1774706462"
+    },
+    {
+      "id": "as004",
+      "title": "Duncraft Nyjer Mesh Sock Bird Feeder",
+      "productUrl": "https://duncraft.com/products/duncraft-nyjer-r-mesh-sock",
+      "image": "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/4875.webp?v=1726496060"
+    },
+    {
+      "id": "nb004",
+      "title": "Wren and Chickadee Nest Box with Recycled Roof",
+      "productUrl": "https://duncraft.com/products/wren-chickadee-nest-box-with-recycled-roof",
+      "image": "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/9122BLUE-A.webp?v=1781538799"
+    },
+    {
+      "id": "ha001",
+      "title": "4-Hook Hummingbird Feeding and Perch Station Kit",
+      "productUrl": "https://thebirdhousechick.com/products/4-hook-hummingbird-feeding-perch-station-kit",
+      "image": "https://cdn.shopify.com/s/files/1/0642/1903/files/1_1664246d-8ecf-41bf-a29b-4e38b8824658.png?v=1776712616"
+    },
+    {
+      "id": "ha003",
+      "title": "64 Inch Contemporary Black Metal Trellis",
+      "productUrl": "https://thebirdhousechick.com/products/american-gardenworks-matte-black-trellis-64-contemporary-design",
+      "image": "https://cdn.shopify.com/s/files/1/0642/1903/files/64__Contemporary_Black_Metal_Trellis_5_a76eb1c7-b434-4a46-b704-146361706f8a.png?v=1741365285"
+    },
+    {
+      "id": "ha004",
+      "title": "Kiwibit Smart Bird Feeder Complete DIY Accessory Kit",
+      "productUrl": "https://kiwibit.com/products/complete-diy-accessory-kit",
+      "image": "https://kiwibit.com/cdn/shop/files/kb_addons-kiwibit-beako_2000x2000_1.jpg?v=1761806400"
+    },
+    {
+      "id": "ob001",
+      "title": "Bird Watching Log Book",
+      "productUrl": "https://www.wayzgoose.com/products/bird-watching-log-book",
+      "image": "https://www.wayzgoose.com/cdn/shop/files/wayzgoose_Bird_Watching_Log_Book_Cover_Crop.jpg?v=1777284713&width=1946"
+    },
+    {
+      "id": "ob002",
+      "title": "Rite in the Rain Field Notebook",
+      "productUrl": "https://shaw-concepts.com/products/rite-in-the-rain-3-x-5-notebook",
+      "image": "https://shaw-concepts.com/cdn/shop/files/RNR_SMALL_TAN.png?v=1714745411&width=416"
+    },
+    {
+      "id": "ob003",
+      "title": "Bird Watching Log Book Journal",
+      "productUrl": "https://namastaynature.com/products/bird-watching-log-book-for-kids-journal",
+      "image": "https://namastaynature.com/cdn/shop/products/birdwatchinglogbookjournalwithfeathercover_300x.jpg?v=1679862038"
+    },
+    {
+      "id": "ob004",
+      "title": "BirdNote Journal",
+      "productUrl": "https://www.penguinrandomhouse.com/books/609948/birdnote-journal-by-birdnote-illustrated-by-emily-poole/",
+      "image": "https://images3.penguinrandomhouse.com/smedia/9781632172846"
+    },
+    {
+      "id": "ob007",
+      "title": "British Bird Sounds CD",
+      "productUrl": "https://shop.bl.uk/products/british-bird-sounds-cd",
+      "image": "https://shop.bl.uk/cdn/shop/products/9780712305129WEB.jpg?v=1607101503&width=416"
+    },
+    {
+      "id": "ob008",
+      "title": "Sibley Backyard Birding Flashcards",
+      "productUrl": "https://www.sibleyguides.com/product/sibley-birding-flash-cards/",
+      "image": "https://www.sibleyguides.com/wp-content/uploads/Flashcards_cover.jpg"
+    },
+    {
+      "id": "ob010",
+      "title": "Jay Personalized Birding Logbook",
+      "productUrl": "https://quillandfinch.com/products/personalized-modern-birding-notebook-birding-life-list-birding-log-book-journal-birdwatching-gift-ideas-birding-gifts-bird-lover-gifts-2",
+      "image": "https://quillandfinch.com/cdn/shop/files/Quill-and-Finch-072025-002.jpg?v=1753388826&width=1445"
+    },
+    {
+      "id": "ob012",
+      "title": "Song Meter Micro 2 Acoustic Recorder",
+      "productUrl": "https://www.wildlifeacoustics.com/products/song-meter-micro-2",
+      "image": "https://www.wildlifeacoustics.com/uploads/products/song-meter-micro-2/_800x418_fit_center-center_82_none/micro-018-fullspace.png?mtime=1773239584"
+    },
+    {
+      "id": "ob014",
+      "title": "2026 Birds Illustrated Wall Calendar",
+      "productUrl": "https://www.turningtruestudios.com/products/2026-birds-wall-calendar",
+      "image": "https://www.turningtruestudios.com/cdn/shop/files/IMG_6461.jpg?v=1762206647"
+    },
+    {
+      "id": "ob015",
+      "title": "Bird Notepads",
+      "productUrl": "https://www.cognitivesurplus.eu/collections/ornithology/products/bird-notepads",
+      "image": "https://www.cognitivesurplus.eu/cdn/shop/products/Pads_Bird.jpg?v=1692662410&width=160"
+    },
+    {
+      "id": "fa001",
+      "title": "Binocular Neck Strap",
+      "productUrl": "https://mavenbuilt.com/products/binocular-neck-strap",
+      "image": "https://mavenbuilt.com/cdn/shop/products/Neck_strap_06_250x.jpg?v=1587503001"
+    },
+    {
+      "id": "fa002",
+      "title": "Rite in the Rain Monsoon Dirtbag Pouch",
+      "productUrl": "https://prospectors.com.au/products/rite-in-the-rain-p97-monsoon-dirtbag-pouch",
+      "image": "https://prospectors.com.au/cdn/shop/files/Rite_in_the_Rain_Monsoon_Dirtbag_Pouch_-_No._P970.jpg?v=1767835284&width=1000"
+    },
+    {
+      "id": "fa003",
+      "title": "Birding Optics Hip Bag",
+      "productUrl": "https://www.gramm-tourpacking.com/shopnow/optics-hip-bag",
+      "image": "https://static1.squarespace.com/static/568e8eb8c647ad13aee47c8f/5d9dfa0aaae814110d7562f5/6777f20e36805a69deadc598/1761682054987/Gramm%2BTourpacking_Lenses%2BHip%2BBag_.jpg?format=1500w"
+    },
+    {
+      "id": "fa004",
+      "title": "Paddle Pouch",
+      "productUrl": "https://paddlenorth.com/products/paddle-pouch",
+      "image": "https://paddlenorth.com/cdn/shop/files/PaddlePouchPhoneCase_1_2e9da558-46d6-4f8f-a8f9-7e4608f160eb.jpg?v=1779389903&width=1512"
+    },
+    {
+      "id": "fa006",
+      "title": "Buteo Photo Gear Hide Buteo Mark III",
+      "productUrl": "https://stealthbirding.co.uk/products/buteo-photo-gear-hide-buteo-mark-iii-brown",
+      "image": "https://stealthbirding.co.uk/cdn/shop/files/buteo-photo-gear-schuiltent-buteo-mark-iii-bruin-full-720150-01-45291-545.jpg?v=1758906736&width=1080"
+    },
+    {
+      "id": "gn003",
+      "title": "Bee Kind Pollinator Wildflower Mix Seed Packets",
+      "productUrl": "https://www.mylittlebelleville.com/products/bee-kind-pollinator-wildflower-mix-seed-packets",
+      "image": "https://cdn.shopify.com/s/files/1/0607/5845/8508/files/39fd7ced4b6d5c2cf9fe5bc1a7e2c88f9a46601dfae2e760f674e9a8d7d212d0.webp?v=1740610434"
+    },
+    {
+      "id": "gn006",
+      "title": "Bee Water Feeder",
+      "productUrl": "https://www.plantnmore.com/products/bee-water-feeder",
+      "image": "https://www.plantnmore.com/cdn/shop/products/beefeeder_9386b117-4937-44f6-aed8-669fcae686c2.jpg?v=1640071819"
+    },
+    {
+      "id": "gn008",
+      "title": "Welcome to Our Nest Stepping Stone",
+      "productUrl": "https://thebirdhousechick.com/products/welcome-to-our-nest-stepping-stone",
+      "image": "https://cdn.shopify.com/s/files/1/0642/1903/files/CopyofD-GC-GE503.png?v=1769110942"
+    },
+    {
+      "id": "gn009",
+      "title": "Cardinal Rain Gauge",
+      "productUrl": "https://duncraft.com/products/cardinal-rain-gauge",
+      "image": "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/GE412_zoom.jpg?v=1721108500"
+    },
+    {
+      "id": "gn010",
+      "title": "Luminites Solar String Lights",
+      "productUrl": "https://birdschoice.com/products/luminites-solar-string-lights",
+      "image": "https://cdn.shopify.com/s/files/1/0770/9032/4705/files/11964_5.webp?v=1774965064"
+    },
+    {
+      "id": "gn013",
+      "title": "Little Ladybug Habitat House",
+      "productUrl": "https://naturenurture.shop/products/ladybug-house",
+      "image": "https://naturenurture.shop/cdn/shop/products/LadybugHouse_1200x1200.webp?v=1680055576"
+    },
+    {
+      "id": "gn016",
+      "title": "Frogilo Toad House",
+      "productUrl": "https://thebirdhousechick.com/products/frogilo-toad-house",
+      "image": "https://cdn.shopify.com/s/files/1/0642/1903/products/Frogilo-Toad-House.jpg?v=1489299167"
+    },
+    {
+      "id": "gn018",
+      "title": "Garden Solitary Bee Habitat",
+      "productUrl": "https://thebirdhousechick.com/products/coveside-solitary-bee-house",
+      "image": "https://cdn.shopify.com/s/files/1/0642/1903/files/CovesideSolitaryBeeHouse.jpg?v=1764003663"
+    },
+    {
+      "id": "cm002",
+      "title": "Birds Choice Bird Feeder and Bird House Cleaner",
+      "productUrl": "https://birdschoice.com/products/bird-feeder-and-bird-house-cleaner",
+      "image": "https://cdn.shopify.com/s/files/1/0589/4642/0906/files/Option_1000x1000_c39af411-c6e5-4320-84b2-38ab0daa9e68.png?v=1737735284"
+    },
+    {
+      "id": "cm004",
+      "title": "Hummingbird Feeder Cleaner, 16 oz",
+      "productUrl": "https://duncraft.com/products/hummingbird-feeder-cleaner-16-oz",
+      "image": "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/98556_A.webp?v=1778614113"
+    },
+    {
+      "id": "cm006",
+      "title": "Window Suction Cups, Set of 6",
+      "productUrl": "https://duncraft.com/products/window-suction-cups-set-of-6",
+      "image": "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/20060KR_zoom.jpg?v=1721100425"
+    },
+    {
+      "id": "cm007",
+      "title": "Classic Bird Feeder Metal Perch Kit Replacement",
+      "productUrl": "https://birdschoice.com/products/classic-bird-feeder-metal-perch-kit-replacement",
+      "image": "https://cdn.shopify.com/s/files/1/0589/4642/0906/products/npcf06-perch-kit-for-classic-feeders.jpg?v=1635262403"
+    },
+    {
+      "id": "cm008",
+      "title": "Vittles Vault Bird Seed Storage Container",
+      "productUrl": "https://www.petmate.com/products/vittles-vault-bird-seed-storage-container",
+      "image": "https://www.petmate.com/cdn/shop/files/4538.GRANITE_STONE.jpg?v=1701973547"
+    },
+    {
+      "id": "cm010",
+      "title": "KCT Airtight Bird Food Storage Containers with Scoop",
+      "productUrl": "https://www.kctdirect.co.uk/products/kct-airtight-containers-with-scoop-for-dry-pet-bird-fish-food",
+      "image": "https://www.kctdirect.co.uk/cdn/shop/files/721cf32d-ea72-491e-99e9-8ad231118a39_4944c84a-9233-4f3e-8e24-04b52f7c20f3.jpg?v=1739195668"
+    },
+    {
+      "id": "cm011",
+      "title": "Complete Bird Hygiene Cleaning Kit",
+      "productUrl": "https://www.gardenbird.co.uk/bird-hygiene-cleaning-kit.html",
+      "image": "https://www.gardenbird.co.uk/media/catalog/product/h/y/hygiene_kit_b.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265"
+    },
+    {
+      "id": "cm014",
+      "title": "Kiwibit Smart Bird Feeder Solar Roof Replacement",
+      "productUrl": "https://kiwibit.com/products/kiwibit-smart-bird-feeder-4-4w-solar-roof-replacement-ip65-waterproof",
+      "image": "https://kiwibit.com/cdn/shop/files/KB_beako_solar_roof_addon_brown__260121.jpg?v=1771927782"
+    },
+    {
+      "id": "cm016",
+      "title": "White Bird Cage Paper Liners, 7 Count",
+      "productUrl": "https://www.quillandroost.com/products/cage-liners-for-birds-for-parrot-parakeet-conure-and-cockatiel-cages-white-20-x-18",
+      "image": "https://www.quillandroost.com/cdn/shop/files/bird-cage-liners-for-easy-clean-up-20-x-18-648743_1200x1199.jpg?v=1712804857"
+    },
+    {
+      "id": "cm017",
+      "title": "Hummingbird Feeder Clear Ant Moat",
+      "productUrl": "https://duncraft.com/products/hummingbird-feeder-clear-ant-moat",
+      "image": "https://cdn.shopify.com/s/files/1/0688/7424/0236/files/WWMOAT-1-C-PDQ.webp?v=1781282543"
+    },
+    {
+      "id": "cm020",
+      "title": "SureFill Super Tote",
+      "productUrl": "https://duncraft.com/products/surefill-super-tote",
+      "image": "https://duncraft.com/cdn/shop/files/CB100P_zoom.jpg?crop=center&height=1200&v=1721102671&width=1200"
+    },
+    {
+      "id": "bh007",
+      "title": "Rustic Metal Vintage Hanging Teapot Bird House",
+      "productUrl": "https://www.newegg.com/p/0T1-0039-00010",
+      "image": "https://c1.neweggimages.com/productimage/nb640/A928D23042715K6O641.jpg"
+    }
+  ]
+}

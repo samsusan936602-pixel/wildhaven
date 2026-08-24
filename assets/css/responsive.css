@@ -8,7 +8,7 @@
   .species-card.large .species-bg { min-height: 400px; }
   .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
   .footer-col:nth-child(4), .footer-col:nth-child(5) { display: none; }
-  .product-masonry { columns: 2; }
+  .product-masonry { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .impact-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
   .scene-product-info { padding: 60px 40px; }
   .payment-methods { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -25,7 +25,7 @@
   .season-panel-content { max-width: 90%; }
   .season-panel-content h2 { font-size: 2rem; }
   .species-grid { grid-template-columns: 1fr 1fr; }
-  .product-masonry { columns: 2; }
+  .product-masonry { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .editorial-grid { grid-template-columns: 1fr 1fr; }
   .scene-product { grid-template-columns: 1fr; }
   .scene-product-reverse .scene-product-img { order: 1; }
@@ -55,7 +55,7 @@
   .species-grid { grid-template-columns: 1fr; }
   .species-card.large { grid-column: span 1; min-height: 300px; }
   .species-card.large .species-bg { min-height: 300px; }
-  .product-masonry { columns: 1; }
+  .product-masonry { grid-template-columns: 1fr; }
   .editorial-grid { grid-template-columns: 1fr; }
   .impact-grid { grid-template-columns: 1fr 1fr; }
   .newsletter-form { flex-direction: column; }

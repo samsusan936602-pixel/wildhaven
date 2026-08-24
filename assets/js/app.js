@@ -110,7 +110,7 @@ function initSearch() {
 
   // Add search button to navbar
   const navbarActions = document.querySelector('.navbar-actions');
-  if (navbarActions) {
+  if (navbarActions && !navbarActions.querySelector('[data-search-toggle]')) {
     const searchBtn = document.createElement('a');
     searchBtn.href = '#';
     searchBtn.className = 'navbar-icon-btn';
@@ -346,7 +346,7 @@ function renderProductList(container, products) {
         <div class="product-card-quick-add" onclick="event.stopPropagation(); addToCartFromCard('${p.id || p.sku}')">Quick Add</div>
       </div>
       <div class="product-card-info">
-        <div class="product-card-category">${p.category || ''}</div>
+        <div class="product-card-cat">${p.category || ''}</div>
         <h4 class="product-card-name">${p.name}</h4>
         <div class="product-card-rating">
           <span class="stars">${'★'.repeat(Math.floor(p.rating || 4.5))}${'☆'.repeat(5 - Math.floor(p.rating || 4.5))}</span>
